@@ -1,0 +1,1 @@
+{"commit_id": 18, "timestamp_utc": "2026-12-23T07:53:32.423579+00:00", "operation": "SIGNATURE_DRIFT", "package_name": "fastapi_routing", "original_bytes": 283488, "skeleton_bytes": 150535, "reduction_pct": 46.89898690597133, "content_hash": "3373ad4e57583d908d715e7c028513f6d1e91cf2cb31c5d2fb2b1f1294fbeaaf"}
