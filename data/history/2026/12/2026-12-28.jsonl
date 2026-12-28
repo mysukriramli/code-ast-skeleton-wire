@@ -1,0 +1,1 @@
+{"commit_id": 21, "timestamp_utc": "2026-12-28T08:52:51.200778+00:00", "operation": "SIGNATURE_DRIFT", "package_name": "fastapi_applications", "original_bytes": 200294, "skeleton_bytes": 147239, "reduction_pct": 26.488561814133227, "content_hash": "33622052d83c63ff411511452505ac350e76c7198f9268b200f0cd3fba7bff4c"}
