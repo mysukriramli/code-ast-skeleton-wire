@@ -1,0 +1,1 @@
+{"commit_id": 25, "timestamp_utc": "2027-01-02T08:32:49.092491+00:00", "operation": "SIGNATURE_DRIFT", "package_name": "pydantic_main", "original_bytes": 73396, "skeleton_bytes": 19971, "reduction_pct": 72.79007030355878, "content_hash": "b31c3eafe79db3ed079704a157bba1c0fdfb6c2af43affff25f7fb0a9bd1cec2"}
